@@ -17,16 +17,12 @@
   <img src="https://skillicons.dev/icons?i=js,nodejs,discord,git,github,vscode&theme=dark" alt="Tech stack" />
 </p>
 
-### Proyek Unggulan
-<p>
-  <a href="https://github.com/rzkyid/AI-Agent-Discord"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rzkyid&repo=AI-Agent-Discord&hide_border=true&theme=transparent&title_color=8b949e&text_color=8b949e&icon_color=8b949e" alt="AI-Agent-Discord" /></a>
-  <a href="https://github.com/rzkyid/pakrw-bot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rzkyid&repo=pakrw-bot&hide_border=true&theme=transparent&title_color=8b949e&text_color=8b949e&icon_color=8b949e" alt="pakrw-bot" /></a>
-  <a href="https://github.com/rzkyid/pakhansip-bot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rzkyid&repo=pakhansip-bot&hide_border=true&theme=transparent&title_color=8b949e&text_color=8b949e&icon_color=8b949e" alt="pakhansip-bot" /></a>
-  <a href="https://github.com/rzkyid/voice-247"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rzkyid&repo=voice-247&hide_border=true&theme=transparent&title_color=8b949e&text_color=8b949e&icon_color=8b949e" alt="voice-247" /></a>
-</p>
+### Proyek
+- [AI-Agent-Discord](https://github.com/rzkyid/AI-Agent-Discord)
+- [pakrw-bot](https://github.com/rzkyid/pakrw-bot) · [pakhansip-bot](https://github.com/rzkyid/pakhansip-bot) · [penghulu-bot](https://github.com/rzkyid/penghulu-bot)
+- [voice-247](https://github.com/rzkyid/voice-247) · [welcome-discord](https://github.com/rzkyid/welcome-discord)
 
 ### Statistik
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rzkyid&show_icons=true&hide_border=true&theme=transparent&title_color=8b949e&icon_color=8b949e&text_color=8b949e" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=rzkyid&hide_border=true&theme=transparent&ring=8b949e&fire=8b949e&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&currStreakNum=8b949e&sideNums=8b949e" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=rzkyid&hide_border=true&theme=transparent&ring=8b949e&fire=8b949e&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e&currStreakNum=8b949e&sideNums=8b949e" alt="GitHub streak" />
 </p>
