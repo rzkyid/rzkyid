@@ -8,19 +8,12 @@
 ---
 
 ### Tentang
-- 🤖 Membuat bot Discord untuk moderasi, sambutan member, voice, dan AI
 - 🏘️ Owner **Gang Desa**, komunitas Discord dengan **100.000+ member**
 - ⚙️ Semua bot dibangun dan diuji langsung di komunitas sendiri
 
-### Tech Stack
 <p>
-  <img src="https://skillicons.dev/icons?i=js,nodejs,discord,git,github,vscode&theme=dark" alt="Tech stack" />
+  <a href="https://discord.gg/gangdesa"><img src="https://img.shields.io/badge/Gabung-Gang%20Desa-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Gabung Gang Desa di Discord" /></a>
 </p>
-
-### Proyek
-- [AI-Agent-Discord](https://github.com/rzkyid/AI-Agent-Discord)
-- [pakrw-bot](https://github.com/rzkyid/pakrw-bot) · [pakhansip-bot](https://github.com/rzkyid/pakhansip-bot) · [penghulu-bot](https://github.com/rzkyid/penghulu-bot)
-- [voice-247](https://github.com/rzkyid/voice-247) · [welcome-discord](https://github.com/rzkyid/welcome-discord)
 
 ### Statistik
 <p>
